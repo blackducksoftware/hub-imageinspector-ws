@@ -106,7 +106,7 @@ configurations.all {
 
 dependencies {
 
-    implementation('com.blackduck.integration:hub-imageinspector-lib:16.0.0') {
+    implementation('com.blackduck.integration:hub-imageinspector-lib:16.0.1') {
         exclude group: 'org.junit.jupiter'
         exclude group: 'org.junit.platform'
         exclude group: 'org.junit'
