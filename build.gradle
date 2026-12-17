@@ -106,7 +106,7 @@ configurations.all {
 
 dependencies {
 
-    implementation('com.blackduck.integration:hub-imageinspector-lib:16.0.0') {
+    implementation('com.blackduck.integration:hub-imageinspector-lib:16.0.1') {
         exclude group: 'org.junit.jupiter'
         exclude group: 'org.junit.platform'
         exclude group: 'org.junit'
@@ -124,7 +124,7 @@ dependencies {
 
 dependencyManagement {
     imports {
-        mavenBom "com.fasterxml.jackson:jackson-bom:2.22.3"
+        mavenBom "com.fasterxml.jackson:jackson-bom:2.23.1"
     }
 }
 
